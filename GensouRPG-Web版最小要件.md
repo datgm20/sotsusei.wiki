@@ -2,7 +2,7 @@
 ## 基本設定
 - [ ] 実行ファイルアイコン
 - [ ] Company NameとProduct NameとVersion設定
-- [ ] タイトルにコピーライト表記
+- [ ] タイトルにコピーライト表記 `Copyright (C) 2021 Team MAGNOLIA` などをタイトルに表記
 - [ ] 「Here Click」を「Click to start」に変更
 - [ ] 未記載のアセットのURLを用意
   - [ ] 剣
