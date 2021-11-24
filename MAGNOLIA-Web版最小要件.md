@@ -5,7 +5,7 @@
 - [ ] タイトルにコピーライト表記 `Copyright (C) 2021 Team MAGNOLIA` などをタイトルに表記
 - [ ] 「Here Click」を「Click to start」に変更
 - [ ] 未記載のアセットのURLを用意
-  - [ ] 剣
+  - [x] 剣 Daelonik Artworks. WideBlade Simple Sword https://assetstore.unity.com/packages/3d/props/weapons/wideblade-simple-sword-15393
   - [ ] スケルトン
   - [ ] 一つ目
   - [ ] ボス
