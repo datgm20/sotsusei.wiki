@@ -1,6 +1,6 @@
 以下、Web公開版の最小要件。
 
-|項目|GensouRPG|HamuEscape|Resource Collecor|Dishooting|設定内容|
+|項目|MAGNOLIA|HamuEscape|Resource Collecor|Dishooting|設定内容|
 |:-:|:-:|:-:|:-:|:-:|:-|
 |実行ファイルのアイコンの設定|x|x|x|x|UnityのPlayer Settingsにて設定。512x512程度の正方形。[よけとる01](https://docs.google.com/document/d/10HDFE0fprWh88hwVYvVyJAZyvBp30y1bbGNvQ_pt7_E/)を参照|
 |Company Nameの設定|x|x|x|x|UnityのPlayer Settingsにてチーム名を設定。特に決まっていなかったら作品名チームのような感じ。例えば「TeamGreening」など。半角英数スペースなし|
