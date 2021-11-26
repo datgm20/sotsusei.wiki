@@ -2,13 +2,9 @@
 ## 基本設定
 - [ ] 実行ファイルアイコン
 - [ ] Company NameとProduct NameとVersion設定
-- [ ] タイトルにコピーライト表記 `Copyright (C) 2021 Team MAGNOLIA` などをタイトルに表記
-- [ ] 「Here Click」を「Click to start」に変更
-- [ ] 未記載のアセットのURLを用意
-  - [x] 剣 Daelonik Artworks. WideBlade Simple Sword https://assetstore.unity.com/packages/3d/props/weapons/wideblade-simple-sword-15393
-  - [ ] スケルトン
-  - [ ] 一つ目
-  - [ ] ボス
+- [x] タイトルにコピーライト表記 `Copyright (C) 2021 Team MAGNOLIA` などをタイトルに表記
+- [x] 「Here Click」を「Click to start」に変更
+- [x] 未記載のアセットのURLを用意
 
 ## #1 開始
 - [ ] プレイヤーの動きを制限
