@@ -1,7 +1,7 @@
 # 必須
 ## 基本設定
 - [ ] 実行ファイルアイコン
-- [ ] Company NameとProduct NameとVersion設定
+- [ ] Company Name設定
 - [ ] タイトルにコピーライト表記 `Copyright (C) 2021 Team MAGNOLIA` などをタイトルに表記
 - [ ] ゲーム画面のスクリーンショットと、インストカードの画像を提出
 - [ ] アセットのURLをcredits.txtに記載して提出
