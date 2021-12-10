@@ -120,22 +120,24 @@ GameEventManagerは、イベントの開始と終了を受け付ける窓口で�
 # 結界を消すBarrierRemover
 結界を消すかどうかを判定するオブジェクトとスクリプトは、結界とは別に用意する。Web版では敵が全滅した時に、指定の結界を消すものがあればよい。
 
-## BarrierRemoverクラス
-### SerializeField
-- Barrier target;
-  - 対応するBarrierのインスタンス
-- IBarrierReporter [] reporters;
-  - 監視対象のオブジェクトのIBarrierReporterのインスタンス配列
+https://github.com/tanakaedu/ZenmetsuSample
 
-### publicクラス
-- void Report(IBarrierReporter)
+## NormaDetectorクラス
+### SerializeField
+- UnityEvent allClearEvent ;
+  - 全てのノルマが達成された時に実行したいイベント
+- DetectedObject[] detectedObjects ;
+  - 監視対象のオブジェクトのDetectedObjectのインスタンス配列
+
+### publicメソッド
+- void Done(DetectedObject)
   - 結界を解除する条件が成立したときに、そのオブジェクトから自らのインスタンスを指定して呼び出すメソッド。過去に送られてきたインタスタンスと異なる時、進行具合を進めて、reportersに設定したすべてのオブジェクトからReport()が呼ばれたらtargetのRemove()を呼び出す
 
-## IBarrierReporterインターフェース
-結界が消える条件となるオブジェクトが、BarrierRemoverクラスと連携するためのメソッドを定義したインターフェース。BarrierRemoverクラスからインスタンスを送り込むことと、結界が消える条件が成立したときに対応するBarrierRemoverクラスのメソッドを呼び出すメソッドを定義する。
+## IDetectedObjectインターフェース
+結界が消える条件となるオブジェクトが、NormaDetectorクラスと連携するためのメソッドを定義したインターフェース。NormaDetectorクラスからインスタンスを送り込むことと、結界が消える条件が成立したときに対応するNormaDetectorクラスのメソッドを呼び出すメソッドを定義する。
 
 ### 定義メソッド
-- void SetInstance(BarrierRemover)
+- void SetDetector(NormaDetector)
   - BarrierRemoverが自らのインスタンスを引数に渡して呼び出す。渡されたインスタンスを記録しておいて、結界を消す条件が成立した時に報告する
 
 
