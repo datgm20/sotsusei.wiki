@@ -2,7 +2,7 @@
 
 |項目|MAGNOLIA|HamuEscape|Resource Collecor|Dishooting|設定内容|
 |:-:|:-:|:-:|:-:|:-:|:-|
-|実行ファイルのアイコンの設定|x|o|x|o|UnityのPlayer Settingsにて設定。512x512程度の正方形。[よけとる01](https://docs.google.com/document/d/10HDFE0fprWh88hwVYvVyJAZyvBp30y1bbGNvQ_pt7_E/)を参照|
+|実行ファイルのアイコンの設定|x|o|o|o|UnityのPlayer Settingsにて設定。512x512程度の正方形。[よけとる01](https://docs.google.com/document/d/10HDFE0fprWh88hwVYvVyJAZyvBp30y1bbGNvQ_pt7_E/)を参照|
 |Company Nameの設定|x|o|x|o|UnityのPlayer Settingsにてチーム名を設定。特に決まっていなかったら作品名チームのような感じ。例えば「TeamGreening」など。半角英数スペースなし|
 |実行ファイル名の設定|x|o|o|o|UnityのPlayer SettingsのProduct Nameにて設定。ゲーム名にする|
 |Versionの設定|x|o|o|o|UnityのPlayer Settingsから設定にて設定。仕上がっていない場合は`0.9.0`、最低限仕上がっている場合は`1.0.0`|
