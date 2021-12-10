@@ -104,15 +104,15 @@ GameEventManagerは、イベントの開始と終了を受け付ける窓口で�
 ## Animator
 以下のAnimationで遷移を作る。
 
-- `BarriorIdle`
+- `BarrierIdle`
   - 光が反射する透明な板の状態
   - デフォルトステートにして、起動時にこの状態にする
-- `BarriorBlock`
+- `BarrierBlock`
   - プレイヤーが一定距離に近づいたり、攻撃したときのアニメ
   - `Flash`トリガーで発動
-  - アニメが終了したらBarriorIdleに戻す
+  - アニメが終了したらBarrierIdleに戻す
   - セルフ移行あり
-- `BarriorFadeout`
+- `BarrierFadeout`
   - 消えるときのアニメ。一度Alphaを1にして不透過にしてから、ShaderTypeをFadeに変更して、透明に消す
   - 最後のフレームにイベントを設定して、バリアをDestroyするスクリプトを呼び出す
 
