@@ -1,7 +1,7 @@
 # 必須
 ## 基本設定
 - [ ] 実行ファイルアイコン
-- [ ] Company NameとProduct NameとVersion設定
+- [x] Company NameとProduct NameとVersion設定
 - [x] タイトルにコピーライト表記 `Copyright (C) 2021 Team MAGNOLIA` などをタイトルに表記
 - [x] 「Here Click」を「Click to start」に変更
 - [x] 未記載のアセットのURLを用意
@@ -16,11 +16,12 @@
 
 ---
 
+- [ ] PostProcessing
+- [ ] ユニティちゃんのアニメの移行速度の調整
 - [x] 各イベントのコルーチン作成
 - [x] 結界オブジェクトとスクリプト
 - [x] 結界を消すオブジェクトとスクリプト
 - [x] 結界を消す条件を敵に設定
-- [ ] ユニティちゃんのアニメの移行速度の調整
 
 ---
 
