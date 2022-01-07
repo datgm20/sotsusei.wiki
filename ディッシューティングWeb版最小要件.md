@@ -1,8 +1,9 @@
 # 必須
-- [ ] EXPのバーの表示不具合
-- [ ] Player SettingsのCompany Nameにチーム名を入力
 
 # 必須完了後
+- [x] EXPのバーの表示不具合
+- [x] Player SettingsのCompany Nameにチーム名を入力
+
 ## エンディング
 - [x] 文字をTextMeshProに差し替え
 - [x] Canvas Scalerを設定
